@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind AI",
+  "description": "Multimodal Generative AI Document Intelligence Platform for OCR, semantic RAG with verifiable citations, multi-version contract comparison, and extraction APIs.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
